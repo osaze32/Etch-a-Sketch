@@ -7,6 +7,10 @@ body {
   background-color: #7d7d7d;
   display: flex;
   flex-direction: column;
+  height: 100vh;
+  width: 100%;
+  padding: 12px;
+  margin-top: 16px;
 }
 
 .heading {
@@ -14,9 +18,40 @@ body {
   margin: 20px;
   color: aliceblue;
   font-weight: 900;
-  outline: 20px solid rgb(165, 103, 103);
 }
 
 .container {
-    
+  margin-top: 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.sketch-container {
+  outline: 20px solid #f0e5e5;
+  display: flex;
+  justify-content: center;
+  height: 800px;
+  width: 800px;
+  background-color: #98c2c2;
+  padding-top: 50px;
+}
+
+.sketch-screen {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  width: 600px;
+  height: 600px;
+  background-color: #bebe6b;
+}
+.sketch-screen > div {
+  height: auto;
+  flex: 1 0 auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.sketch-screen > div > * {
+  flex: 1;  
 }
